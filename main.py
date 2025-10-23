@@ -24,14 +24,14 @@ class CalculatorApp(QMainWindow):
             # 각 QLineEdit 위젯에서 텍스트를 가져옵니다.
             num1_text = self.ui.numEdit1.text()
             num2_text = self.ui.numEdit2.text()
-            num3_text = self.ui.numEdit3.text()
+            
 
             # 입력이 비어있지 않으면 float으로 변환하여 더합니다. 비어있으면 0으로 처리합니다.
             num1 = float(num1_text) if num1_text else 0
             num2 = float(num2_text) if num2_text else 0
-            num3 = float(num3_text) if num3_text else 0
+        
 
-            total = num1 + num2 + num3
+            total = num1 + num2 
             # 결과 레이블에 계산 결과를 설정합니다.
             self.ui.resultLabel.setText(f"결과: {total}")
         except ValueError:
