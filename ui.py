@@ -42,7 +42,7 @@ class Ui_MainWindow(object):
         self.formLayout.setWidget(2, QFormLayout.ItemRole.FieldRole, self.numEdit3)
         self.verticalLayout.addLayout(self.formLayout)
         self.addButton = QPushButton(self.centralwidget)
-        self.addButton.setText(u"더하기")
+        self.addButton.setText(u"add")
         self.verticalLayout.addWidget(self.addButton)
         self.resultLabel = QLabel(self.centralwidget)
         self.resultLabel.setText(u"결과: ")
