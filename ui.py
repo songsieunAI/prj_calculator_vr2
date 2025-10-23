@@ -41,7 +41,7 @@ class Ui_MainWindow(object):
         self.addButton.setText(u"add")
         self.verticalLayout.addWidget(self.addButton)
         self.resultLabel = QLabel(self.centralwidget)
-        self.resultLabel.setText(u"결과: ")
+        self.resultLabel.setText(u"result: ")
         font = QFont()
         font.setPointSize(14)
         self.resultLabel.setFont(font)
